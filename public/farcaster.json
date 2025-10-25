@@ -1,0 +1,14 @@
+{
+  "name": "TrendBet",
+  "version": "next",
+  "iconUrl": "https://trendbet.xyz/logo-256x256.png",
+  "splashImageUrl": "https://trendbet.xyz/splash-200x200.png",
+  "splashBackgroundColor": "#1A1A2E",
+  "homeUrl": "https://trendbet.xyz/miniapp",
+  "webhookUrl": "https://trendbet.xyz/api/farcaster-webhook",
+  "accountAssociation": {
+    "header": "Connect your Farcaster account with TrendBet to access social prediction markets.",
+    "payload": "eyJkb21haW4iOiJ0cmVuZGJldC54eXoiLCJ0aW1lc3RhbXAiOjE3MDkwNzM2MDB9",
+    "signature": "0x..."
+  }
+}
